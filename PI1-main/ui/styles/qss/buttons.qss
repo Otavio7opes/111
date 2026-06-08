@@ -1,0 +1,67 @@
+/* LabQuiz — Botões */
+
+QPushButton#btnRed {
+    background-color: #C8001E;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 22px;
+    font-weight: 600;
+    font-size: 13px;
+}
+QPushButton#btnRed:hover  { background-color: #9A0016; }
+QPushButton#btnRed:pressed { background-color: #7A0010; }
+QPushButton#btnRed:disabled { background-color: #E8E2D8; color: #A8A29E; }
+
+QPushButton#btnTeal {
+    background-color: #243438;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 22px;
+    font-weight: 600;
+    font-size: 13px;
+}
+QPushButton#btnTeal:hover  { background-color: #384F55; }
+QPushButton#btnTeal:pressed { background-color: #1A2629; }
+
+QPushButton#btnGhost {
+    background-color: white;
+    color: #44403C;
+    border: 1.5px solid #E8E2D8;
+    border-radius: 10px;
+    padding: 9px 18px;
+    font-weight: 500;
+    font-size: 13px;
+}
+QPushButton#btnGhost:hover  { border-color: #C8001E; color: #C8001E; }
+QPushButton#btnGhost:pressed { background-color: #FBE8EC; }
+
+QPushButton#btnIcon {
+    background: none;
+    border: none;
+    border-radius: 8px;
+    padding: 4px;
+    color: #A8A29E;
+    font-size: 14px;
+}
+QPushButton#btnIcon:hover { background: #F5F1EB; color: #1C1917; }
+
+QPushButton#sidebarItem {
+    background: none;
+    border: none;
+    border-left: 3px solid transparent;
+    border-radius: 0;
+    padding: 9px 16px;
+    text-align: left;
+    font-weight: 400;
+    font-size: 12px;
+    color: rgba(255,255,255,130);
+}
+QPushButton#sidebarItem:hover { background: rgba(255,255,255,15); color: rgba(255,255,255,215); }
+QPushButton#sidebarItem[active="true"] {
+    background: rgba(200,0,30,50);
+    border-left-color: #C8001E;
+    color: white;
+    font-weight: 600;
+}
